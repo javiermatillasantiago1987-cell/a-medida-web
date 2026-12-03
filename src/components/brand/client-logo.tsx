@@ -27,7 +27,7 @@ export function ClientLogo({ client, className }: ClientLogoProps) {
       <span className="relative block h-[70%] w-[82%]">
         <Image
           alt={client.alt}
-          className="object-contain opacity-75 grayscale saturate-50 contrast-110 transition duration-200 group-hover:opacity-100 group-hover:grayscale-0 group-hover:saturate-100 group-focus-visible:opacity-100 group-focus-visible:grayscale-0 group-focus-visible:saturate-100"
+          className="object-contain opacity-75 grayscale saturate-50 contrast-110 transition duration-200 [@media(hover:none)]:opacity-100 group-hover:opacity-100 group-hover:grayscale-0 group-hover:saturate-100 group-focus-visible:opacity-100 group-focus-visible:grayscale-0 group-focus-visible:saturate-100"
           fill
           sizes="(min-width: 1280px) 220px, (min-width: 1024px) 25vw, (min-width: 640px) 33vw, 50vw"
           src={client.logo}

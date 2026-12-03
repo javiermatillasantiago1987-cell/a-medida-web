@@ -116,10 +116,12 @@ export const allClientsSection: ClientLogoSection = {
   intro: {
     eyebrow: "Clientes",
     title: "Clientes y proyectos",
-    description:
-      "Una vista completa de las marcas registradas hasta ahora para la presencia corporativa de A-Medida.",
   },
   items: [...clientLogos].sort((current, next) => current.order - next.order),
+  cta: {
+    label: "Hablemos de tu negocio",
+    href: "/contacto?sector=hosteleria",
+  },
 };
 
 export const clientsPageContent: PageContent = {

@@ -13,7 +13,7 @@ export default async function ContactoPage({ searchParams }: { searchParams: Pro
   const address = "hola@somosamedida.es";
   const emailHref = `mailto:${address}?subject=${encodeURIComponent(sectorName ? `Consulta A-Medida | ${sectorName}` : "Consulta A-Medida")}&body=${encodeURIComponent(sectorName ? `Especialización: ${sectorName}\n\nCuéntanos sobre tu negocio:\n` : "Cuéntanos sobre tu negocio:\n")}`;
   return (
-    <section className="mx-auto grid w-full max-w-6xl gap-10 px-4 py-16 sm:px-6 md:grid-cols-[0.95fr_1.05fr] md:py-24">
+    <section className="mx-auto grid w-full max-w-6xl grid-cols-1 gap-10 px-4 py-16 sm:px-6 md:grid-cols-[0.95fr_1.05fr] md:py-24">
       <div>
         <p className="text-xs font-semibold tracking-[0.18em] text-primary uppercase">
           {contactPageContent.hero.eyebrow}
@@ -26,10 +26,10 @@ export default async function ContactoPage({ searchParams }: { searchParams: Pro
         </p>
         {sectorName ? <p className="mt-6 inline-block border-l-2 border-primary bg-section px-4 py-2 text-sm font-semibold">Consulta sobre {sectorName}</p> : <div className="mt-6 flex flex-wrap gap-2 text-sm"><span className="mr-2 text-muted-foreground">Tu especialización:</span><a className="underline underline-offset-4" href={specializations.hosteleria.contactPath}>Hostelería</a><span aria-hidden="true">·</span><a className="underline underline-offset-4" href={specializations.retail.contactPath}>Contra-Tendencia</a></div>}
         <div className="mt-8 flex flex-wrap gap-3">
-          <Button asChild size="lg">
+          <Button asChild size="lg" className="h-auto min-h-11 max-w-full whitespace-normal px-5 py-2 text-left">
             <a href={emailHref}>
-              <Mail aria-hidden="true" className="h-4 w-4" />
-              Escribir a {address}
+              <Mail aria-hidden="true" className="h-4 w-4 shrink-0" />
+              <span className="min-w-0 [overflow-wrap:anywhere]">Escribir a {address}</span>
             </a>
           </Button>
         </div>
